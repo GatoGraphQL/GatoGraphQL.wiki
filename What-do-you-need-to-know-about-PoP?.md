@@ -1,0 +1,1 @@
+Hi everyone, please write down in this wiki what things you need to know about PoP. I'll reply also here, so these responses are visible to everyone, and also they will be added to the documentation.
