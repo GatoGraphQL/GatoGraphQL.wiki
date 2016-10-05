@@ -1,0 +1,1 @@
+Hi everyone, please list down what ideas/features/crazy concepts you would like to see implemented using the PoP framework, and then we can analyze if we make them come true and how.
