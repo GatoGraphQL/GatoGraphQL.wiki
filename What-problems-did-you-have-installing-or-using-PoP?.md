@@ -1,1 +1,0 @@
-PHP Exceptions? Javascript errors? Etc. I can try to explain why they happen.
