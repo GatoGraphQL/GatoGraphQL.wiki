@@ -1,1 +1,1 @@
-Welcome to the PoP wiki! Please feel free to use the wiki to either ask for information, contribute ideas, suggest possible implementations, volunteer to contribute for the project, etc
+(nothing here...)
